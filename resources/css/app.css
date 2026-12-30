@@ -1,0 +1,105 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+@import 'bootstrap/dist/css/bootstrap.min.css';
+@import 'bootstrap-icons/font/bootstrap-icons.css';
+
+:root {
+    --primary-color: #2457d6;
+    --dark-color: #172033;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: var(--dark-color);
+    background: #f8f9fc;
+}
+
+.navbar-brand {
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.nav-link {
+    font-weight: 500;
+}
+
+.hero-section {
+    background:
+        linear-gradient(90deg, rgba(10, 25, 55, .9), rgba(10, 25, 55, .35)),
+        linear-gradient(135deg, #163a70, #527fc2);
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+}
+
+.min-vh-50 {
+    min-height: 480px;
+}
+
+.search-wrapper {
+    margin-top: -45px;
+    position: relative;
+    z-index: 2;
+}
+
+.search-card {
+    border-radius: 16px;
+}
+
+.form-control,
+.form-select,
+.input-group-text {
+    min-height: 46px;
+}
+
+.hotel-card {
+    border: none;
+    border-radius: 14px;
+    overflow: hidden;
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.hotel-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, .1) !important;
+}
+
+.hotel-image {
+    height: 220px;
+    background-size: cover;
+    background-position: center;
+}
+
+.hotel-one {
+    background-image: url('https://images.unsplash.com/photo-1566073771259-6a8506099945?w=900');
+}
+
+.hotel-two {
+    background-image: url('https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=900');
+}
+
+.hotel-three {
+    background-image: url('https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=900');
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-primary:hover {
+    background-color: #1945b5;
+    border-color: #1945b5;
+}
+
+@media (max-width: 767px) {
+    .hero-section,
+    .min-vh-50 {
+        min-height: 400px;
+    }
+
+    .search-wrapper {
+        margin-top: 20px;
+    }
+}
